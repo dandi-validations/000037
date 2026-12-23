@@ -1,0 +1,185 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-23 14:10:02,208 [    INFO] Validating 150 files
+2026-12-23 14:10:15,752 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:10:16,584 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:10:17,049 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:10:17,724 [    INFO] [1/150] sub-420011/sub-420011_ses-777914830_behavior+ophys.nwb: 9 issues
+2026-12-23 14:10:18,048 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:10:18,351 [    INFO] [2/150] sub-420011/sub-420011_ses-778864809_behavior+ophys.nwb: 9 issues
+2026-12-23 14:10:18,505 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:10:20,001 [    INFO] [3/150] sub-420011/sub-420011_ses-779650018_behavior+ophys.nwb: 9 issues
+2026-12-23 14:10:23,001 [    INFO] [4/150] sub-408021/sub-408021_ses-759660390_behavior+ophys.nwb: 9 issues
+2026-12-23 14:10:23,827 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:10:24,040 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:10:25,177 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:11:26,647 [    INFO] [5/150] sub-420011/sub-420011_ses-779650018_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:11:27,894 [    INFO] [6/150] sub-420011/sub-420011_ses-778864809_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:11:31,634 [    INFO] [7/150] sub-420011/sub-420011_ses-777914830_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:11:38,827 [    INFO] [8/150] sub-420011/sub-420011_ses-778864809_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:11:39,158 [    INFO] [9/150] sub-420011/sub-420011_ses-779650018_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:11:42,150 [    INFO] [10/150] sub-420011/sub-420011_ses-777914830_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:11:44,561 [    INFO] [11/150] sub-408021/sub-408021_ses-759189643_behavior+ophys.nwb: 9 issues
+2026-12-23 14:11:47,334 [    INFO] [12/150] sub-408021/sub-408021_ses-758519303_behavior+ophys.nwb: 9 issues
+2026-12-23 14:12:51,933 [    INFO] [13/150] sub-408021/sub-408021_ses-759189643_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:12:53,160 [    INFO] [14/150] sub-408021/sub-408021_ses-758519303_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:12:55,264 [    INFO] [15/150] sub-408021/sub-408021_ses-759660390_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:12:58,030 [    INFO] [16/150] sub-433458/sub-433458_ses-829520904_behavior+ophys.nwb: 9 issues
+2026-12-23 14:13:01,382 [    INFO] [17/150] sub-408021/sub-408021_ses-759660390_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:13:01,851 [    INFO] [18/150] sub-433458/sub-433458_ses-829520904_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:13:02,486 [    INFO] [19/150] sub-408021/sub-408021_ses-758519303_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:13:08,915 [    INFO] [20/150] sub-408021/sub-408021_ses-759189643_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:13:14,009 [    INFO] [21/150] sub-433458/sub-433458_ses-828475005_behavior+ophys.nwb: 9 issues
+2026-12-23 14:13:14,079 [    INFO] [22/150] sub-433458/sub-433458_ses-827300090_behavior+ophys.nwb: 9 issues
+2026-12-23 14:13:14,402 [    INFO] [23/150] sub-433458/sub-433458_ses-826659257_behavior+ophys.nwb: 9 issues
+2026-12-23 14:14:19,413 [    INFO] [24/150] sub-433458/sub-433458_ses-826659257_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:14:19,612 [    INFO] [25/150] sub-433458/sub-433458_ses-828475005_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:14:24,846 [    INFO] [26/150] sub-433458/sub-433458_ses-826659257_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:14:31,785 [    INFO] [27/150] sub-433458/sub-433458_ses-827300090_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:14:33,580 [    INFO] [28/150] sub-433458/sub-433458_ses-829520904_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:14:34,904 [    INFO] [29/150] sub-433458/sub-433458_ses-827300090_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:14:40,525 [    INFO] [30/150] sub-433451/sub-433451_ses-825180479_behavior+ophys.nwb: 9 issues
+2026-12-23 14:14:40,572 [    INFO] [31/150] sub-433451/sub-433451_ses-824434038_behavior+ophys.nwb: 9 issues
+2026-12-23 14:14:41,146 [    INFO] [32/150] sub-433451/sub-433451_ses-823453391_behavior+ophys.nwb: 9 issues
+2026-12-23 14:15:37,219 [    INFO] [33/150] sub-433451/sub-433451_ses-825180479_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:15:45,424 [    INFO] [34/150] sub-433458/sub-433458_ses-828475005_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:15:45,749 [    INFO] [35/150] sub-433451/sub-433451_ses-824434038_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:15:48,786 [    INFO] [36/150] sub-433451/sub-433451_ses-823453391_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:15:50,456 [    INFO] [37/150] sub-411424/sub-411424_ses-761944562_behavior+ophys.nwb: 9 issues
+2026-12-23 14:15:51,166 [    INFO] [38/150] sub-433451/sub-433451_ses-824434038_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:15:55,584 [    INFO] [39/150] sub-411424/sub-411424_ses-762250376_behavior+ophys.nwb: 9 issues
+2026-12-23 14:15:56,438 [    INFO] [40/150] sub-411424/sub-411424_ses-761624763_behavior+ophys.nwb: 9 issues
+2026-12-23 14:16:01,773 [    INFO] [41/150] sub-433451/sub-433451_ses-823453391_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:16:59,190 [    INFO] [42/150] sub-411424/sub-411424_ses-761944562_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:17:07,465 [    INFO] [43/150] sub-411424/sub-411424_ses-761624763_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:17:08,651 [    INFO] [44/150] sub-433451/sub-433451_ses-825180479_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:17:09,834 [    INFO] [45/150] sub-411424/sub-411424_ses-761944562_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:17:13,143 [    INFO] [46/150] sub-412933/sub-412933_ses-768807532_behavior+ophys.nwb: 9 issues
+2026-12-23 14:17:13,341 [    INFO] [47/150] sub-411424/sub-411424_ses-761624763_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:17:14,734 [    INFO] [48/150] sub-412933/sub-412933_ses-763949859_behavior+ophys.nwb: 9 issues
+2026-12-23 14:17:26,071 [    INFO] [49/150] sub-411424/sub-411424_ses-762250376_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:18:19,058 [    INFO] [50/150] sub-411424/sub-411424_ses-762250376_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:18:21,441 [    INFO] [51/150] sub-412933/sub-412933_ses-767254594_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:18:24,029 [    INFO] [52/150] sub-412933/sub-412933_ses-765427689_behavior+ophys.nwb: 9 issues
+2026-12-23 14:18:27,048 [    INFO] [53/150] sub-412933/sub-412933_ses-764897534_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:18:28,207 [    INFO] [54/150] sub-412933/sub-412933_ses-763949859_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:18:33,081 [    INFO] [55/150] sub-412933/sub-412933_ses-764897534_behavior+ophys.nwb: 9 issues
+2026-12-23 14:18:36,233 [    INFO] [56/150] sub-412933/sub-412933_ses-764897534_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:18:36,668 [    INFO] [57/150] sub-412933/sub-412933_ses-767254594_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:18:41,232 [    INFO] [58/150] sub-412933/sub-412933_ses-767254594_behavior+ophys.nwb: 9 issues
+2026-12-23 14:18:41,706 [    INFO] [59/150] sub-412933/sub-412933_ses-766755831_behavior+ophys.nwb: 9 issues
+2026-12-23 14:18:47,553 [    INFO] [60/150] sub-412933/sub-412933_ses-765427689_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:19:25,034 [    INFO] [61/150] sub-412933/sub-412933_ses-765427689_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:19:29,740 [    INFO] [62/150] sub-411771/sub-411771_ses-761269197_behavior+ophys.nwb: 9 issues
+2026-12-23 14:19:33,981 [    INFO] [63/150] sub-412933/sub-412933_ses-768807532_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:19:50,364 [    INFO] [64/150] sub-412933/sub-412933_ses-766755831_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:19:51,113 [    INFO] [65/150] sub-412933/sub-412933_ses-763949859_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:19:55,479 [    INFO] [66/150] sub-411771/sub-411771_ses-760659782_behavior+ophys.nwb: 9 issues
+2026-12-23 14:20:08,225 [    INFO] [67/150] sub-412933/sub-412933_ses-768807532_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:20:14,115 [    INFO] [68/150] sub-412933/sub-412933_ses-766755831_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:20:18,610 [    INFO] [69/150] sub-411771/sub-411771_ses-760260459_behavior+ophys.nwb: 9 issues
+2026-12-23 14:20:52,661 [    INFO] [70/150] sub-411771/sub-411771_ses-760260459_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:20:54,036 [    INFO] [71/150] sub-411771/sub-411771_ses-760260459_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:20:57,272 [    INFO] [72/150] sub-411771/sub-411771_ses-761269197_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:20:57,647 [    INFO] [73/150] sub-411771/sub-411771_ses-761269197_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:21:03,328 [    INFO] [74/150] sub-433448/sub-433448_ses-829283315_behavior+ophys.nwb: 9 issues
+2026-12-23 14:21:03,620 [    INFO] [75/150] sub-433448/sub-433448_ses-826338612_behavior+ophys.nwb: 9 issues
+2026-12-23 14:21:05,327 [    INFO] [76/150] sub-411771/sub-411771_ses-760659782_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:21:10,425 [    INFO] [77/150] sub-433448/sub-433448_ses-826819032_behavior+ophys.nwb: 9 issues
+2026-12-23 14:21:28,093 [    INFO] [78/150] sub-433448/sub-433448_ses-828816509_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:21:30,237 [    INFO] [79/150] sub-411771/sub-411771_ses-760659782_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:22:17,578 [    INFO] [80/150] sub-433448/sub-433448_ses-829283315_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:22:18,782 [    INFO] [81/150] sub-433448/sub-433448_ses-829283315_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:22:22,610 [    INFO] [82/150] sub-433448/sub-433448_ses-826819032_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:22:27,395 [    INFO] [83/150] sub-433448/sub-433448_ses-828816509_behavior+ophys.nwb: 9 issues
+2026-12-23 14:22:31,851 [    INFO] [84/150] sub-418779/sub-418779_ses-778374308_behavior+ophys.nwb: 9 issues
+2026-12-23 14:22:45,992 [    INFO] [85/150] sub-433448/sub-433448_ses-826338612_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:22:46,243 [    INFO] [86/150] sub-433448/sub-433448_ses-826819032_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:23:03,378 [    INFO] [87/150] sub-433448/sub-433448_ses-826338612_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:23:07,860 [    INFO] [88/150] sub-418779/sub-418779_ses-779152062_behavior+ophys.nwb: 9 issues
+2026-12-23 14:23:37,537 [    INFO] [89/150] sub-418779/sub-418779_ses-779152062_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:23:43,508 [    INFO] [90/150] sub-418779/sub-418779_ses-778374308_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:23:45,394 [    INFO] [91/150] sub-418779/sub-418779_ses-777496949_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:23:53,415 [    INFO] [92/150] sub-433448/sub-433448_ses-828816509_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:23:57,397 [    INFO] [93/150] sub-418779/sub-418779_ses-777496949_behavior+ophys.nwb: 9 issues
+2026-12-23 14:23:58,401 [    INFO] [94/150] sub-433414/sub-433414_ses-826187862_behavior+ophys.nwb: 9 issues
+2026-12-23 14:23:58,906 [    INFO] [95/150] sub-433414/sub-433414_ses-826773996_behavior+ophys.nwb: 9 issues
+2026-12-23 14:23:58,979 [    INFO] [96/150] sub-433414/sub-433414_ses-827833392_behavior+ophys.nwb: 9 issues
+2026-12-23 14:24:00,873 [    INFO] [97/150] sub-418779/sub-418779_ses-778374308_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:24:09,531 [    INFO] [98/150] sub-418779/sub-418779_ses-779152062_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:24:12,579 [    INFO] [99/150] sub-418779/sub-418779_ses-777496949_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:24:18,100 [    INFO] [100/150] sub-440889/sub-440889_ses-836968429_behavior+ophys.nwb: 9 issues
+2026-12-23 14:25:07,288 [    INFO] [101/150] sub-433414/sub-433414_ses-827833392_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:25:15,868 [    INFO] [102/150] sub-433414/sub-433414_ses-826773996_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:25:20,677 [    INFO] [103/150] sub-440889/sub-440889_ses-834403597_behavior+ophys.nwb: 9 issues
+2026-12-23 14:25:21,132 [    INFO] [104/150] sub-440889/sub-440889_ses-838633305_behavior+ophys.nwb: 9 issues
+2026-12-23 14:25:21,837 [    INFO] [105/150] sub-433414/sub-433414_ses-826773996_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:25:28,464 [    INFO] [106/150] sub-440889/sub-440889_ses-836968429_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:25:29,425 [    INFO] [107/150] sub-433414/sub-433414_ses-826187862_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:25:34,346 [    INFO] [108/150] sub-433414/sub-433414_ses-827833392_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:25:44,138 [    INFO] [109/150] sub-433414/sub-433414_ses-826187862_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:25:49,185 [    INFO] [110/150] sub-440889/sub-440889_ses-837360280_behavior+ophys.nwb: 9 issues
+2026-12-23 14:25:49,488 [    INFO] [111/150] sub-440889/sub-440889_ses-833704570_behavior+ophys.nwb: 9 issues
+2026-12-23 14:26:27,033 [    INFO] [112/150] sub-440889/sub-440889_ses-838633305_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:26:31,920 [    INFO] [113/150] sub-440889/sub-440889_ses-832883243_behavior+ophys.nwb: 9 issues
+2026-12-23 14:26:56,310 [    INFO] [114/150] sub-440889/sub-440889_ses-833704570_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:26:59,221 [    INFO] [115/150] sub-440889/sub-440889_ses-836968429_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:27:04,362 [    INFO] [116/150] sub-440889/sub-440889_ses-834403597_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:27:08,081 [    INFO] [117/150] sub-440889/sub-440889_ses-837360280_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:27:09,226 [    INFO] [118/150] sub-440889/sub-440889_ses-833704570_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:27:12,682 [    INFO] [119/150] sub-411400/sub-411400_ses-760269100_behavior+ophys.nwb: 9 issues
+2026-12-23 14:27:12,869 [    INFO] [120/150] sub-440889/sub-440889_ses-832883243_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:27:14,214 [    INFO] [121/150] sub-411400/sub-411400_ses-761730740_behavior+ophys.nwb: 9 issues
+2026-12-23 14:27:43,881 [    INFO] [122/150] sub-440889/sub-440889_ses-837360280_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:27:52,499 [    INFO] [123/150] sub-440889/sub-440889_ses-838633305_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:27:57,796 [    INFO] [124/150] sub-411400/sub-411400_ses-759872185_behavior+ophys.nwb: 9 issues
+2026-12-23 14:27:57,831 [    INFO] [125/150] sub-411400/sub-411400_ses-759666166_behavior+ophys.nwb: 9 issues
+2026-12-23 14:28:16,432 [    INFO] [126/150] sub-440889/sub-440889_ses-832883243_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:28:24,729 [    INFO] [127/150] sub-440889/sub-440889_ses-834403597_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:28:27,616 [    INFO] [128/150] sub-411400/sub-411400_ses-761730740_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:28:29,814 [    INFO] [129/150] sub-411400/sub-411400_ses-763646681_behavior+ophys.nwb: 9 issues
+2026-12-23 14:28:33,174 [    INFO] [130/150] sub-411400/sub-411400_ses-763646681_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:28:37,792 [    INFO] [131/150] sub-411400/sub-411400_ses-762415169_behavior+ophys.nwb: 9 issues
+2026-12-23 14:29:12,438 [    INFO] [132/150] sub-411400/sub-411400_ses-760269100_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:29:26,575 [    INFO] [133/150] sub-411400/sub-411400_ses-762415169_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:29:37,445 [    INFO] [134/150] sub-411400/sub-411400_ses-759872185_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:29:46,225 [    INFO] [135/150] sub-411400/sub-411400_ses-761730740_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:29:47,311 [    INFO] [136/150] sub-411400/sub-411400_ses-760269100_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:29:52,175 [    INFO] [137/150] sub-413663/sub-413663_ses-766502238_behavior+ophys.nwb: 9 issues
+2026-12-23 14:29:52,889 [    INFO] [138/150] sub-411400/sub-411400_ses-759666166_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:29:58,024 [    INFO] [139/150] sub-411400/sub-411400_ses-759872185_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:30:03,420 [    INFO] [140/150] sub-413663/sub-413663_ses-765193831_behavior+ophys.nwb: 9 issues
+2026-12-23 14:30:37,356 [    INFO] [141/150] sub-411400/sub-411400_ses-762415169_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:30:42,175 [    INFO] [142/150] sub-411400/sub-411400_ses-763646681_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:30:42,287 [    INFO] [143/150] sub-413663/sub-413663_ses-764704289_behavior+ophys.nwb: 9 issues
+2026-12-23 14:30:45,373 [    INFO] [144/150] sub-411400/sub-411400_ses-759666166_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:30:57,381 [    INFO] [145/150] sub-413663/sub-413663_ses-766502238_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:31:00,384 [    INFO] [146/150] sub-413663/sub-413663_ses-765193831_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:31:11,664 [    INFO] [147/150] sub-413663/sub-413663_ses-764704289_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:31:23,984 [    INFO] [148/150] sub-413663/sub-413663_ses-766502238_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:32:10,432 [    INFO] [149/150] sub-413663/sub-413663_ses-764704289_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:32:11,155 [    INFO] [150/150] sub-413663/sub-413663_ses-765193831_obj-raw_behavior+image+ophys.nwb: 18 issues
+2026-12-23 14:32:12,859 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 2400
+By severity:
+  ERROR: 1300
+  WARNING: 950
+  INFO: 150
+By validator:
+  pynwb: 1300
+  nwbinspector: 950
+  dandi: 150
+By standard:
+  NWB: 1300
+  N/A: 950
+  DANDI-LAYOUT: 150
+2026-12-23 14:32:12,862 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.09.59Z-4066.log
+2026-12-23 14:32:13,702 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.32.13Z-39150.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
